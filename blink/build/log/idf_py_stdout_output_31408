@@ -1,0 +1,5 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=1 C:\Users\ark29\projects\hardware\blink
+-- IDF_TARGET not set, using default target: esp32
+-- Found Git: C:/Program Files/Git/mingw64/bin/git.exe (found version "2.51.2.windows.1")
+-- Minimal build - OFF
+-- Configuring incomplete, errors occurred!
